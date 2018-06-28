@@ -1,6 +1,6 @@
 Welcome to the kafkaproject wiki!
 
-Steps to install Kafka
+Steps to install Kafka simple
 
 1.- Install Java
 
