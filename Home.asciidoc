@@ -18,11 +18,11 @@ Steps to install Kafka
 
 5.- Install Kafka Server:
 
-wget http://www-eu.apache.org/dist/kafka/1.1.0/kafka_2.11-1.1.0.tgz
+`wget http://www-eu.apache.org/dist/kafka/1.1.0/kafka_2.11-1.1.0.tgz
 
 6. Create Kafka Directory
 
-sudo mkdir /opt/Kafka
-cd /opt/Kafka
+`sudo mkdir /opt/Kafka
+`cd /opt/Kafka
 
 
