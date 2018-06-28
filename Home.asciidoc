@@ -1,12 +1,22 @@
 Welcome to the kafkaproject wiki!
+
 Steps to install Kafka
+
 1.- Install Java
-2. Check java is installed type: 
+
+2.- Check java is installed type: 
 
 `$java -version`
 
 3 .- Install zookeeper
+
 `$sudo apt-get install zookeeperd`
 
 4.- check zookeeper is running after installing
+
 `$netstat -ant | grep :2181`
+
+5.- Install Kafka Server:
+
+wget http://mirror.fibergrid.in/apache/kafka/0.10.0.1/kafka_2.10-0.10.0.1.tgz
+
