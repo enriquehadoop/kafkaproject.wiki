@@ -46,4 +46,16 @@ Steps to install Kafka simple
 `./kafka-topics.sh --list --zookeeper localhost:2181`
 
 11.- Run producer 
+
 `./kafka-console-producer.sh --broker-list localhost:9092 --topic mexico`
+
+12.- Import / Export Data. Command below will trigger the process, the file standalone.properties will contain the  target file
+
+`./connect-standalone.sh /home/ubuntu/kafka_2.11-2.0.0/config/connect-standalone.properties /home/ubuntu/kafka_2.11-2.0.0/config/connect-file-source.properties`
+
+
+13.- In different window run command below, if you modified the target file, changes will be reflected on console below:
+
+
+`./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic connect-test --from-beginning`
+
