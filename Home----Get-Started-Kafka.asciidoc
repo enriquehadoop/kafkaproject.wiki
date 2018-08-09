@@ -28,4 +28,16 @@ Steps to install Kafka simple
 
 `cd /opt/Kafka`
 
+7.- #within bin folder
+#run kafka-server-start
+
+`./kafka-server-start.sh /home/ubuntu/kafka_2.11-2.0.0/config/server.properties`
+
+8.- Create topic
+
+`./kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic mexico`
+
+9.- Consume topic
+
+`./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic mexico--from-beginning`
 
