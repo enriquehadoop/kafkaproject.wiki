@@ -41,3 +41,9 @@ Steps to install Kafka simple
 
 `./kafka-console-consumer.sh --bootstrap-server localhost:9092 --topic mexico--from-beginning`
 
+10.- list topics
+
+`./kafka-topics.sh --list --zookeeper localhost:2181`
+
+11.- Run producer 
+`./kafka-console-producer.sh --broker-list localhost:9092 --topic mexico`
